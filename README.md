@@ -24,14 +24,23 @@ Positioning the arm inside the moving target provides a reward of 0.1 per timest
 
 
 ## Dependencies
-In order to run this code you will require:
 
-1.  Python 3 with the packages in the following repository: https://github.com/udacity/deep-reinforcement-learning, including pytorch.
+**Install (Python 3.8+):**
+```bash
+pip install -r requirements.txt
+```
 
-2.  The ml-agents package, which can be the installed following the following instructions: https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Installation.md
+- **PyTorch** (>=2.0)
+- **NumPy** (>=1.24)
+- **matplotlib** (>=3.8)
+- **mlagents-envs** (==0.28.0) – Unity ML-Agents Python interface
 
-3.  The Reacher Unity environment specific to your operating system, which can be found here: https://github.com/udacity/deep-reinforcement-learning/tree/master/p2_continuous-control. After cloning this environment download the Reacher environment appropriate to your operating system, place the Reacher Folder with the root directory, and change it's path when loaded at the beginning of the notebooks.
+**Reacher Unity environment:** Download from [Udacity p2_continuous-control](https://github.com/udacity/deep-reinforcement-learning/tree/master/p2_continuous-control). Place the Reacher folder in the project root. Set `REACHER_ENV_PATH` if your executable path differs from the default:
+- Windows: `Reacher_Windows_x86_64/Reacher.exe`
+- macOS: `Reacher.app`
+- Linux: `Reacher_Linux/Reacher.x86_64`
 
+See [MIGRATION.md](MIGRATION.md) for upgrade notes from older setups.
 
 ## How to run the repository
 

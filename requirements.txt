@@ -1,0 +1,6 @@
+# DDPG Reacher - Modernized for 2025
+torch>=2.0.0,<2.5.0
+numpy>=1.24.0,<3.0
+matplotlib>=3.8.0
+protobuf>=3.19.0,<4
+mlagents-envs==0.28.0
